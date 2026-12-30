@@ -27,6 +27,7 @@ skills/
   video-factory/    # retired: points to movie-factory
   marketing/        # marketing skills
   product/          # product skills
+  design/           # visual design skills
   qa/               # general content QA
     <skill-name>/
       SKILL.md

@@ -18,6 +18,11 @@
       "skills": ["idea-hunter"]
     },
     {
+      "title": "Design",
+      "description": "Skills for visual design work - app icons, artwork, store assets.",
+      "skills": ["app-icon-design"]
+    },
+    {
       "title": "QA",
       "description": "Skills for reviewing and checking content - accuracy, tone, consistency.",
       "skills": []
