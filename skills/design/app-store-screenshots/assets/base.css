@@ -1,0 +1,14 @@
+/* Structure only: canvas, panels, a neutral device, two depth tokens. The look belongs in the set's own CSS. */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0 }
+html, body { background: #fff; overflow: hidden }
+.strip { position: absolute; top: 0; left: 0; width: calc(var(--w) * var(--n)); height: var(--h); overflow: hidden; -webkit-font-smoothing: antialiased }
+.panel { position: absolute; top: 0; left: calc(var(--w) * var(--i)); width: var(--w); height: var(--h); overflow: hidden }
+.across { position: absolute }
+
+/* Neutral drawn phone: no camera, no buttons, no maker's details. Set --d (width), left and top. */
+.device { --d: calc(var(--w) * .78); position: absolute; width: var(--d); padding: calc(var(--d) * .024); border-radius: calc(var(--d) * .165); background: #0c0c0f; box-shadow: var(--shadow-device), inset 0 0 0 1px rgba(255,255,255,.14) }
+.device > .screen { position: relative; overflow: hidden; border-radius: calc(var(--d) * .142) }
+.device > .screen > img { display: block; width: 100% }
+
+:root { --shadow-device: 0 30px 70px rgba(0,0,0,.25); --shadow-lift: 0 18px 40px rgba(0,0,0,.18) }
+.lift { position: absolute; box-shadow: var(--shadow-lift) }
