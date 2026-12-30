@@ -5,7 +5,7 @@ Custom agent skills, installable via skills.sh (`npx skills add jadennguyendev/s
 ## Layout
 
 - One folder per skill: `skills/<group>/<skill-name>/SKILL.md`
-- Existing groups: `video-factory`, `marketing`, `product`, `qa`
+- Existing groups: `video-factory`, `marketing`, `product`, `design`, `qa`
 - `video-factory` is retired: its one skill points users to the movie-factory Claude Code plugin. Add nothing to it
 - `skills.sh.json` groups skills on the repo's skills.sh page
 
